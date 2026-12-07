@@ -1,30 +1,49 @@
-# Student Marks Prediction
+# Student Marks Prediction | Machine Learning
 
 ## Project Overview
-A Machine Learning project that predicts students' marks based on the provided student dataset. The project covers data exploration, data ingestion, model training, and prediction.
+A machine learning project developed to predict students' marks using student performance data. It follows a structured workflow covering data ingestion, exploratory data analysis, data transformation, model training, and prediction.
 
 ## Key Features
-- Exploratory Data Analysis (EDA) to understand student data.
+- Exploratory Data Analysis (EDA).
 - Data ingestion and preprocessing.
-- Machine Learning model training for marks prediction.
-- Exception handling and error handling to manage unexpected inputs and execution errors.
-- Organized workflow using Jupyter Notebooks.
+- Model training and hyperparameter tuning.
+- Modular project structure using Python packages.
+- Exception handling and error handling.
+- Separate exception-handling test file.
+- Model artifacts for storing trained outputs.
 
 ## Project Structure
 ```text
 Mlproject/
+├── artifacts/          # Model and processing artifacts
+├── catboost_info/      # CatBoost-related training information
 ├── notebook/
 │   ├── 1. EDA STUDENT PERFORMANCE.ipynb
 │   ├── 2. MODEL TRAINING.ipynb
-│   ├── stud.csv
-│   └── catboost_info/
+│   └── stud.csv
+├── src/                # Modular source code
+├── test_exception.py   # Exception handling tests
+├── requirements.txt    # Project dependencies
+├── setup.py            # Project setup configuration
+├── .gitignore
+└── README.md
 ```
 
-## Technologies
+## Technologies Used
 - Python
-- Jupyter Notebook
 - Machine Learning
-- Data Analysis
+- Pandas
+- NumPy
+- Scikit-learn
+- CatBoost
+- Jupyter Notebook
 
-## Objective
-To apply machine learning techniques to student data and predict student marks while developing practical skills in data preprocessing, model training, and error handling.
+## Learning Outcomes
+- Understanding an end-to-end machine learning workflow.
+- Building modular and reusable Python code.
+- Working with data ingestion and transformation.
+- Training models and performing hyperparameter tuning.
+- Implementing exception and error handling.
+
+## Project Objective
+To build a structured machine learning solution for student marks prediction while developing practical experience in model development, Python project organization, and error handling.
